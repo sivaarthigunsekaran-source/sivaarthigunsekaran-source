@@ -100,25 +100,49 @@
 ### 💜 VIVID Trans-Tech Solutions Pvt. Ltd. — Intern
 **July 2025**
 
-- Developed responsive user interfaces using React.js.
-- Assisted in backend development using Java.
-- Participated in debugging, testing and feature implementation.
-- Collaborated with team members to improve application functionality.
+<div align="center">
+
+### 💜 VIVID Trans-Tech Solutions Pvt. Ltd. — Intern
+
+**July 2025**
+
+Developed responsive user interfaces using React.js.<br/>
+Assisted in backend development using Java.<br/>
+Participated in debugging, testing and feature implementation.<br/>
+Collaborated with team members to improve application functionality.
+
+</div>
 
 ### 🩵 KM UniTech — Marketing Intern
 **June 2026**
 
-- Assisted with marketing campaigns and promotional activities.
-- Supported brand promotion and digital marketing initiatives.
-- Gained practical exposure to marketing strategies and campaign execution.
+<div align="center">
+
+### 🩵 KM UniTech — Marketing Intern
+
+**June 2026**
+
+Assisted with marketing campaigns and promotional activities.<br/>
+Supported brand promotion and digital marketing initiatives.<br/>
+Gained practical exposure to marketing strategies and campaign execution.
+
+</div>
 
 ### 💜 CodSoft — Artificial Intelligence Intern
 **May 2026 – June 2026**
 
-- Participated in a virtual Artificial Intelligence internship.
-- Worked on AI-related tasks and projects using Python.
-- Explored fundamental AI concepts and applications.
-- Strengthened programming and problem-solving skills.
+<div align="center">
+
+### 💜 CodSoft — Artificial Intelligence Intern
+
+**May 2026 – June 2026**
+
+Participated in a virtual Artificial Intelligence internship.<br/>
+Worked on AI-related tasks and projects using Python.<br/>
+Explored fundamental AI concepts and applications.<br/>
+Strengthened programming and problem-solving skills.
+
+</div>
 
 </div>
 
@@ -137,11 +161,16 @@ Implemented AI-powered translation.<br/>
 Integrated WebRTC-based video calling.<br/>
 Built using HTML, CSS, JavaScript, Python and FastAPI.
 </p>
+<div align="center">
+
 
 
 <a href="https://github.com/sivaarthigunasekaran-source/polyglot_chat">
-<img src="https://img.shields.io/badge/View_Project-DDF2FF?style=for-the-badge&logo=github&logoColor=5B4B8A"/>
+<img src="https://img.shields.io/badge/View_Project-GitHub-DDF2FF?style=for-the-badge&logo=github&logoColor=5B4B8A"/>
 </a>
+
+</div>
+
 
 <br/>
 
@@ -155,9 +184,20 @@ Generated emotion-based recommendations.<br/>
 Built using Python, OpenCV, HTML and CSS.
 </p>
 
-<a href="https://github.com/sivaarthigunasekaran-source/Real-Time-Facial-Emotion-Detection-Using-Deep-Learning">
-<img src="https://img.shields.io/badge/View_Project-FCE4EC?style=for-the-badge&logo=github&logoColor=C56A8A"/>
+<div align="center">
+
+### 🩵 2. Real-Time Facial Emotion Detection Using Deep Learning
+
+Developed an AI-based facial emotion detection system using computer vision.<br/>
+Recognized facial expressions.<br/>
+Generated emotion-based recommendations.<br/>
+Tech Stack: Python, OpenCV, HTML, CSS.
+
+<a href="https://github.com/sivaarthigunasekaran-source?tab=repositories">
+<img src="https://img.shields.io/badge/View_Project-GitHub-FCE4EC?style=for-the-badge&logo=github&logoColor=C56A8A"/>
 </a>
+
+
 
 </div>
 
@@ -167,12 +207,14 @@ Built using Python, OpenCV, HTML and CSS.
 
 <div align="center">
 
-**Vice President — National Service Scheme (NSS)**
 
-- Served as NSS Vice President for two years.
-- Led volunteer teams.
-- Organized community service activities.
-- Developed leadership, teamwork and event coordination skills.
+
+### 💜 Vice President — National Service Scheme (NSS)
+
+Served as NSS Vice President for two years.<br/>
+Led volunteer teams.<br/>
+Organized community service activities.<br/>
+Developed leadership, teamwork and event coordination skills.
 
 </div>
 
@@ -212,27 +254,22 @@ Built using Python, OpenCV, HTML and CSS.
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
+
+<h2 align="center">📊 GitHub Stats 💜</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sivaarthigunasekaran-source&show_icons=true&theme=default&title_color=8B72B5&icon_color=B58ACB&text_color=6B6280&bg_color=F8F3FF&border_color=E6D9FF&hide_border=false" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivaarthigunasekaran-source&show_icons=true&theme=default&title_color=9B83C9&icon_color=B58ACB&text_color=6B6280&bg_color=F8F3FF&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaarthigunasekaran-source&layout=compact&theme=default&title_color=8B72B5&text_color=6B6280&bg_color=F8F3FF&border_color=E6D9FF&hide_border=false" />
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=sivaarthigunasekaran-source&theme=default&background=F8F3FF&ring=B58ACB&fire=E9A0B5&currStreakLabel=8B72B5&sideLabels=8B72B5&currStreakNum=6B6280&sideNums=6B6280&dates=9B91AA&border=E6D9FF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaarthigunasekaran-source&layout=compact&title_color=9B83C9&text_color=6B6280&bg_color=F8F3FF&hide_border=true"/>
 
 </div>
 
----
-
-<h2 align="center">📈 Contribution Activity</h2>
+<h2 align="center">🌸 Contribution Activity 🩵</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaarthigunasekaran-source&bg_color=F8F3FF&color=8B72B5&line=B58ACB&point=E9A0B5&area=true&hide_border=false&border_color=E6D9FF" width="100%"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sivaarthigunasekaran-source&bg_color=F8F3FF&color=9B83C9&line=B58ACB&point=E9A0B5&area=true&hide_border=true"/>
 
 </div>
 
