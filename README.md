@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋, I'm Sivaarthi G
 
-<!--
-**sivaarthigunsekaran-source/sivaarthigunsekaran-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | B.Tech Information Technology
 
-Here are some ideas to get you started:
+- 🎓 B.Tech IT Student (2023–2027)
+- 🏫 Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College
+- 💻 Interested in Frontend and Web Development
+- 🌱 Currently learning React.js and JavaScript
+- 📍 Chennai, India
+- 📫 Email: sivaarthigunasekaran@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- Java
+- Python
+- JavaScript
+- HTML5
+- CSS3
+- React.js
+
+### 🚀 GitHub
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/sivaarthigunsekaran-source)
