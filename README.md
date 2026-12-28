@@ -252,28 +252,6 @@ Developed leadership, teamwork and event coordination skills.
 
 </div>
 
----
-
-
-<h2 align="center">📊 GitHub Stats 💜</h2>
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivaarthigunasekaran-source&show_icons=true&theme=default&title_color=9B83C9&icon_color=B58ACB&text_color=6B6280&bg_color=F8F3FF&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaarthigunasekaran-source&layout=compact&title_color=9B83C9&text_color=6B6280&bg_color=F8F3FF&hide_border=true"/>
-
-</div>
-
-<h2 align="center">🌸 Contribution Activity 🩵</h2>
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sivaarthigunasekaran-source&bg_color=F8F3FF&color=9B83C9&line=B58ACB&point=E9A0B5&area=true&hide_border=true"/>
-
-</div>
-
----
 
 <h2 align="center">🌐 Connect With Me</h2>
 
