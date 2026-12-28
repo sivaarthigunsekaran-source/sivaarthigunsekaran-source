@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E6D9FF,50:DDF2FF,100:FCE4EC&height=180&section=header&text=SIVAARTHI%20G&fontSize=42&fontColor=555577&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18"/>
+</div>
 <div align="center">
 
 # 👋 Hi, I'm SIVAARTHI G
@@ -28,7 +30,8 @@
 
 ---
 
-## 👩‍💻 About Me
+<hr/>
+<h2 align="center">💜 About Me 🩵</h2>
 
 - 🎓 B.Tech Information Technology student (2023–2027).
 - 🏫 Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai.
@@ -40,7 +43,8 @@
 - 🎯 Interested in Java Development, Frontend Development and Full Stack Development.
 - 📧 Email: sivaarthigunasekaran@gmail.com
 
-## 🎓 Education
+<hr/>
+<h2 align="center">🩵 Education 💜</h2>
 
 | Qualification | Institution | Year | Score |
 |---|---|---|---|
@@ -105,8 +109,10 @@
 
 **Tech Stack:** HTML, CSS, JavaScript, Python, FastAPI.
 
-<a href="https://github.com/sivaarthigunasekaran-source/polyglot_chat">
-<img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
+<a href="https://github.com/sivaarthigunsekaran-source/polyglot_chat">
+<img src="
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/sivaarthigunasekaran-source/polyglot_chat)
+" />
 </a>
 
 ### 2. Real-Time Facial Emotion Detection Using Deep Learning
@@ -118,7 +124,9 @@
 **Tech Stack:** Python, OpenCV, HTML, CSS.
 
 <a href="https://github.com/sivaarthigunasekaran-source/Real-Time-Facial-Emotion-Detection-Using-Deep-Learning">
-<img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
+<img src="
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/sivaarthigunasekaran-source/Real-Time-Facial-Emotion-Detection-Using-Deep-Learning)
+" />
 </a>
 
 ## 🏆 Leadership & Activities
