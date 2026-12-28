@@ -1,50 +1,60 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E6D9FF,50:DDF2FF,100:FCE4EC&height=180&section=header&text=SIVAARTHI%20G&fontSize=42&fontColor=555577&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18"/>
-</div>
+
 <div align="center">
 
-# 👋 Hi, I'm SIVAARTHI G
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:E6D9FF,50:DDF2FF,100:FCE4EC&text=Hi%20There!%20I'm%20SIVAARTHI%20G&fontSize=35&fontColor=5B4B8A&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-### Aspiring Software Developer | Java | Python | JavaScript | React.js
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=3000&pause=1000&color=9B83C9&center=true&vCenter=true&width=600&lines=Java+%7C+Python+%7C+JavaScript;Frontend+Development+Enthusiast;Always+Learning+%7C+Always+Building" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Frontend+Development+Enthusiast;Java+%7C+Python+%7C+JavaScript;Building+Projects+and+Learning+Every+Day" />
+<br/>
 
-<p>
 <a href="https://sivaarthigunasekaran.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=netlify" />
+<img src="https://img.shields.io/badge/Portfolio-E6D9FF?style=for-the-badge&logo=googlechrome&logoColor=6B5B95"/>
 </a>
 <a href="https://www.linkedin.com/in/sivaarthi-gunasekaran-614003322">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-DDF2FF?style=for-the-badge&logo=linkedin&logoColor=3976A8"/>
 </a>
-<a href="https://github.com/sivaarthigunasekaran-source/sivaarthigunasekaran-source/blob/main/Sivaarthi-Resume.pdf">
-<img src="https://img.shields.io/badge/Resume-View-green?style=for-the-badge&logo=adobeacrobatreader" />
+<a href="Sivaarthi-Resume.pdf">
+<img src="https://img.shields.io/badge/Resume-FCE4EC?style=for-the-badge&logo=adobeacrobatreader&logoColor=C56A8A"/>
 </a>
 <a href="mailto:sivaarthigunasekaran@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+<img src="https://img.shields.io/badge/Email-E8E0F8?style=for-the-badge&logo=gmail&logoColor=B05B83"/>
 </a>
-</p>
 
-<img src="https://komarev.com/ghpvc/?username=sivaarthigunasekaran-source&label=Profile%20Views&color=blueviolet&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=sivaarthigunasekaran-source&label=Profile%20Views&color=C8B6E2&style=flat" />
 
 </div>
 
 ---
 
-<hr/>
 <h2 align="center">💜 About Me 🩵</h2>
 
-- 🎓 B.Tech Information Technology student (2023–2027).
-- 🏫 Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai.
-- 📍 Chennai, India.
-- 💻 Interested in Software Development and Frontend Development.
-- 🌱 Currently learning React.js and improving my JavaScript skills.
-- 🧩 Passionate about problem-solving and building practical applications.
-- 🤝 Former Vice President of National Service Scheme (NSS) for two years.
-- 🎯 Interested in Java Development, Frontend Development and Full Stack Development.
-- 📧 Email: sivaarthigunasekaran@gmail.com
+<div align="center">
 
-<hr/>
+🎓 B.Tech Information Technology student (2023–2027).
+
+🏫 Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai.
+
+📍 Chennai, India.
+
+💻 Interested in Software Development and Frontend Development.
+
+🌱 Currently learning React.js and improving my JavaScript skills.
+
+🧩 Passionate about problem-solving and building practical applications.
+
+🤝 Former Vice President of National Service Scheme (NSS) for two years.
+
+🎯 Interested in Java Development, Frontend Development and Full Stack Development.
+
+📧 **Email:** sivaarthigunasekaran@gmail.com
+
+</div>
+
+---
+
 <h2 align="center">🩵 Education 💜</h2>
+
+<div align="center">
 
 | Qualification | Institution | Year | Score |
 |---|---|---|---|
@@ -52,146 +62,210 @@
 | HSC | Government Higher Secondary School, Cuddalore | 2023 | 88% |
 | SSLC | Government Higher Secondary School, Cuddalore | 2021 | 92% |
 
-## 🛠️ Technical Skills
+</div>
 
-**Programming Languages**
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,js" />
-</p>
+<h2 align="center">🛠️ Technical Skills</h2>
 
-**Web Technologies**
+<h3 align="center">💻 Programming Languages</h3>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react" />
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,python,js&theme=light" />
+</div>
 
-**Professional Skills**
+<h3 align="center">🌐 Web Technologies</h3>
 
-- Communication
-- Teamwork
-- Adaptability
-- Problem-solving
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=light" />
+</div>
 
-## 💼 Internship Experience
+<h3 align="center">🤝 Professional Skills</h3>
 
-### VIVID Trans-Tech Solutions Pvt. Ltd. — Intern
-*July 2025*
+<div align="center">
+
+<img src="https://img.shields.io/badge/Communication-E6D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Teamwork-DDF2FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Adaptability-FCE4EC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Problem_Solving-E8E0F8?style=for-the-badge"/>
+
+</div>
+
+---
+
+<h2 align="center">💼 Internship Experience</h2>
+
+<div align="center">
+
+### 💜 VIVID Trans-Tech Solutions Pvt. Ltd. — Intern
+**July 2025**
 
 - Developed responsive user interfaces using React.js.
 - Assisted in backend development using Java.
 - Participated in debugging, testing and feature implementation.
 - Collaborated with team members to improve application functionality.
 
-### KM UniTech — Marketing Intern
-*June 2026*
+### 🩵 KM UniTech — Marketing Intern
+**June 2026**
 
 - Assisted with marketing campaigns and promotional activities.
 - Supported brand promotion and digital marketing initiatives.
 - Gained practical exposure to marketing strategies and campaign execution.
 
-### CodSoft — Artificial Intelligence Intern
-*May 2026 – June 2026*
+### 💜 CodSoft — Artificial Intelligence Intern
+**May 2026 – June 2026**
 
 - Participated in a virtual Artificial Intelligence internship.
 - Worked on AI-related tasks and projects using Python.
 - Explored fundamental AI concepts and applications.
 - Strengthened programming and problem-solving skills.
 
-## 🚀 Projects
+</div>
 
-### 1. Polyglot Chat
+---
+
+<h2 align="center">🚀 Projects</h2>
+
+<div align="center">
+
+### 💜 1. Polyglot Chat
 **AI-Powered Multilingual Communication Platform**
 
-- Developed a multilingual chat and video communication platform.
+Developed a multilingual chat and video communication platform.
+
 - Implemented AI-powered translation.
 - Integrated WebRTC-based video calling.
+- Built using HTML, CSS, JavaScript, Python and FastAPI.
 
-**Tech Stack:** HTML, CSS, JavaScript, Python, FastAPI.
-
-<a href="https://github.com/sivaarthigunsekaran-source/polyglot_chat">
-<img src="
-[![View Project](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/sivaarthigunasekaran-source/polyglot_chat)
-" />
+<a href="https://github.com/sivaarthigunasekaran-source/polyglot_chat">
+<img src="https://img.shields.io/badge/View_Project-DDF2FF?style=for-the-badge&logo=github&logoColor=5B4B8A"/>
 </a>
 
-### 2. Real-Time Facial Emotion Detection Using Deep Learning
+<br/>
 
-- Developed an AI-based facial emotion detection system using computer vision.
+### 🩵 2. Real-Time Facial Emotion Detection Using Deep Learning
+
+Developed an AI-based facial emotion detection system using computer vision.
+
 - Recognized facial expressions.
 - Generated emotion-based recommendations.
-
-**Tech Stack:** Python, OpenCV, HTML, CSS.
+- Built using Python, OpenCV, HTML and CSS.
 
 <a href="https://github.com/sivaarthigunasekaran-source/Real-Time-Facial-Emotion-Detection-Using-Deep-Learning">
-<img src="
-[![View Project](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/sivaarthigunasekaran-source/Real-Time-Facial-Emotion-Detection-Using-Deep-Learning)
-" />
+<img src="https://img.shields.io/badge/View_Project-FCE4EC?style=for-the-badge&logo=github&logoColor=C56A8A"/>
 </a>
 
-## 🏆 Leadership & Activities
+</div>
 
-### Vice President — National Service Scheme (NSS)
+---
+
+<h2 align="center">🏆 Leadership & Activities</h2>
+
+<div align="center">
+
+**Vice President — National Service Scheme (NSS)**
 
 - Served as NSS Vice President for two years.
 - Led volunteer teams.
 - Organized community service activities.
 - Developed leadership, teamwork and event coordination skills.
 
-## 📜 Certifications & Achievements
-
-- HackerRank CSS (Basic) Certificate — April 2026.
-- 2-Star Bronze Badge in Problem Solving — HackerRank.
-- Certificate of Participation — QuizOff 2026: India's Biggest AI Quiz.
-- Zen with Ten Badge.
-- Certificate of Participation — Crowwd: Monsoon Money.
-- Twenty Bounty Badge.
-- Certificate of Participation — Google Gemini QuizOff Main Quiz.
-
-## 💻 HackerRank
-
-<a href="https://www.hackerrank.com/profile/sivaarthigunsek1">
-<img src="https://img.shields.io/badge/HackerRank-View_Profile-2EC866?style=for-the-badge&logo=hackerrank" />
-</a>
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sivaarthigunasekaran-source&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaarthigunasekaran-source&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sivaarthigunasekaran-source&theme=tokyonight&hide_border=true" />
-
 </div>
 
-## 📈 Contribution Activity
+---
+
+<h2 align="center">📜 Certifications & Achievements</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaarthigunasekaran-source&theme=tokyo-night&hide_border=true" width="100%" />
+🏅 HackerRank CSS (Basic) Certificate — April 2026.
 
-</div>
+🏅 2-Star Bronze Badge in Problem Solving — HackerRank.
 
-## 🌐 Connect With Me
+🏅 Certificate of Participation — QuizOff 2026: India's Biggest AI Quiz.
 
-<div align="center">
+🏅 Zen with Ten Badge.
 
-<a href="https://www.linkedin.com/in/sivaarthi-gunasekaran-614003322">LinkedIn</a> •
-<a href="https://sivaarthigunasekaran.netlify.app/">Portfolio</a> •
-<a href="https://github.com/sivaarthigunasekaran-source">GitHub</a> •
-<a href="https://www.hackerrank.com/profile/sivaarthigunsek1">HackerRank</a> •
-<a href="mailto:sivaarthigunasekaran@gmail.com">Email</a>
+🏅 Certificate of Participation — Crowwd: Monsoon Money.
+
+🏅 Twenty Bounty Badge.
+
+🏅 Certificate of Participation — Google Gemini QuizOff Main Quiz.
 
 </div>
 
 ---
 
+<h2 align="center">💻 HackerRank</h2>
+
 <div align="center">
 
-### ✨ Thanks for visiting my GitHub profile!
+<a href="https://www.hackerrank.com/profile/sivaarthigunsek1">
+<img src="https://img.shields.io/badge/Visit_HackerRank-E8E0F8?style=for-the-badge&logo=hackerrank&logoColor=2EC866"/>
+</a>
 
-**Always Learning | Always Building | Always Growing 🚀**
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sivaarthigunasekaran-source&show_icons=true&theme=default&title_color=8B72B5&icon_color=B58ACB&text_color=6B6280&bg_color=F8F3FF&border_color=E6D9FF&hide_border=false" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaarthigunasekaran-source&layout=compact&theme=default&title_color=8B72B5&text_color=6B6280&bg_color=F8F3FF&border_color=E6D9FF&hide_border=false" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=sivaarthigunasekaran-source&theme=default&background=F8F3FF&ring=B58ACB&fire=E9A0B5&currStreakLabel=8B72B5&sideLabels=8B72B5&currStreakNum=6B6280&sideNums=6B6280&dates=9B91AA&border=E6D9FF" />
+
+</div>
+
+---
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaarthigunasekaran-source&bg_color=F8F3FF&color=8B72B5&line=B58ACB&point=E9A0B5&area=true&hide_border=false&border_color=E6D9FF" width="100%"/>
+
+</div>
+
+---
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sivaarthi-gunasekaran-614003322">
+<img src="https://img.shields.io/badge/LinkedIn-DDF2FF?style=for-the-badge&logo=linkedin&logoColor=3976A8"/>
+</a>
+
+<a href="https://sivaarthigunasekaran.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-E6D9FF?style=for-the-badge&logo=googlechrome&logoColor=6B5B95"/>
+</a>
+
+<a href="https://github.com/sivaarthigunasekaran-source">
+<img src="https://img.shields.io/badge/GitHub-FCE4EC?style=for-the-badge&logo=github&logoColor=5B4B8A"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/sivaarthigunsek1">
+<img src="https://img.shields.io/badge/HackerRank-E8E0F8?style=for-the-badge&logo=hackerrank&logoColor=2EC866"/>
+</a>
+
+<a href="mailto:sivaarthigunasekaran@gmail.com">
+<img src="https://img.shields.io/badge/Email-FCE4EC?style=for-the-badge&logo=gmail&logoColor=C56A8A"/>
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FCE4EC,50:DDF2FF,100:E6D9FF&section=footer"/>
+
+### 💜 Thanks for visiting my GitHub profile! 🩵
+
+**Always Learning | Always Building | Always Improving**
 
 </div>
