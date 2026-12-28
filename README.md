@@ -132,10 +132,12 @@
 **AI-Powered Multilingual Communication Platform**
 
 Developed a multilingual chat and video communication platform.
+<p align="center">
+Implemented AI-powered translation.<br/>
+Integrated WebRTC-based video calling.<br/>
+Built using HTML, CSS, JavaScript, Python and FastAPI.
+</p>
 
-- Implemented AI-powered translation.
-- Integrated WebRTC-based video calling.
-- Built using HTML, CSS, JavaScript, Python and FastAPI.
 
 <a href="https://github.com/sivaarthigunasekaran-source/polyglot_chat">
 <img src="https://img.shields.io/badge/View_Project-DDF2FF?style=for-the-badge&logo=github&logoColor=5B4B8A"/>
@@ -147,9 +149,11 @@ Developed a multilingual chat and video communication platform.
 
 Developed an AI-based facial emotion detection system using computer vision.
 
-- Recognized facial expressions.
-- Generated emotion-based recommendations.
-- Built using Python, OpenCV, HTML and CSS.
+<p align="center">
+Recognized facial expressions.<br/>
+Generated emotion-based recommendations.<br/>
+Built using Python, OpenCV, HTML and CSS.
+</p>
 
 <a href="https://github.com/sivaarthigunasekaran-source/Real-Time-Facial-Emotion-Detection-Using-Deep-Learning">
 <img src="https://img.shields.io/badge/View_Project-FCE4EC?style=for-the-badge&logo=github&logoColor=C56A8A"/>
